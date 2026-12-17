@@ -1,0 +1,28 @@
+name: permission_handler_apple
+description: Permission plugin for Flutter. Fork of Baseflow permission_handler_apple 9.4.7 with an added macOS implementation.
+repository: https://github.com/baseflow/flutter-permission-handler
+issue_tracker: https://github.com/Baseflow/flutter-permission-handler/issues
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.10.3
+  flutter: ">=3.3.0"
+
+flutter:
+  plugin:
+    implements: permission_handler
+    platforms:
+      ios:
+        pluginClass: PermissionHandlerPlugin
+      macos:
+        pluginClass: PermissionHandlerPlugin
+
+dependencies:
+  flutter:
+    sdk: flutter
+  permission_handler_platform_interface: ^4.2.0
+
+dev_dependencies:
+  flutter_lints: ^1.0.4
+  plugin_platform_interface: ^2.0.0

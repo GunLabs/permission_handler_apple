@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+.AppleDouble
+
+# Flutter/Dart 构建产物
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+build/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/
+
+# IDE / Melos 本地文件
+*.iml
+pubspec_overrides.yaml
+devtools_options.yaml
+
+# Lock files
+pubspec.lock
+/example/.dart_tool/
